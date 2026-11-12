@@ -8,7 +8,7 @@ Aspiring **Data & Backend Engineer** focused on building scalable data pipelines
 - 📫 **Reach me at:** [vysyarajuvarun@gmail.com](mailto:vysyarajuvarun@gmail.com)
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:vysyarajuvarun@gmail.com)
+[![Email](https://shields.io)](mailto:vysyarajuvarunsai@gmail.com)
 
 ---
 
