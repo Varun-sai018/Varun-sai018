@@ -64,19 +64,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea" />
 </p>
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Varun-sai018&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varun-sai018&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Varun-sai018&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 💻 LeetCode Profile
 
 <p align="center">
